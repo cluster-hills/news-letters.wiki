@@ -16,5 +16,5 @@ This is not a one time event. As the years go by, Swetha and I will keep writing
 Our parents and grandparents taught us many values and habits. They never asked questions on WHY something was important vs other. My generation has lost the reasoning behind most of our habits and that in turn diminished the value of those virtues. This is an elaborate exercise to capture why we ask you to do something.
 ## News Letters
 
-* [Do your Job](./newsletters/do-your-job.md)
+* [Do your Job](https://github.com/cluster-hills/news-letters/wiki/do-your-job)
 ## Further Reading
