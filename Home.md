@@ -17,5 +17,6 @@ Our parents and grandparents taught us many values and habits. They never explai
 ## Newsletters
 
 * [Do Your Job](https://github.com/cluster-hills/news-letters/wiki/do-your-job)
-
-## Further Reading
+* Empathy
+* Sachin Tendulkar, Patriots and the Spurs
+* Newspapers

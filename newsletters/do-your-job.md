@@ -1,4 +1,4 @@
-# This is the First Newsletter
+# Do Your Job
 
 Hello Sharan, Siri,<br/>What are the odds that I would start with *Do Your Job* for my first newsletter? We have talked about this so many times over the last five years. Do I still have something to say on this? Yes.
 
@@ -12,7 +12,7 @@ AA-->Adone(Done)
 AA-->|This is not working out|B[Speak Up]
 B-->|I stood up and spoke<br/>No one listens|BB[Listen]
 B-->Bdone(Done)
-BB-->|I spoke, I listened<br/>I cant take it anymore|CC[Be Nice]
+BB-->|I spoke, I listened<br/>I can't take it anymore|CC[Be Nice]
 BB-->BBDone(Done)
 CC-->CCDone(Done)
 ```
@@ -31,7 +31,17 @@ It is easy to focus on fights and miss the point of this exercise. A fight is th
 These are the right things to do. There would be no villains in the world if everyone did their job.<br/>That is not reality. The Patriots won the NFL Championship six out of the 20 years that Bill coached them. What happened in the other years? Did they not do their jobs? They did — their opponents wanted it more. We will talk about will and motivation another time. For now, the takeaway is that simply deciding to do your job means you succeed most of the time.
 
 ## Speak up / Listen
-The decision to speak up or stand up for a cause is not taken lightly. Stand up for your family, your friends, and the causes you believe in. 
+The decision to speak up or stand up for a cause is not taken lightly. Stand up for your family, your friends, and the causes you believe in.<br/>
 
 ## Be Nice
 This is when you are most agitated. None of your previous efforts worked. Don't let your frustration show. It could hurt your own family or friends.
+
+## Summary
+
+Arjuna, in the Mahabharata, did not want to fight his grandfather Bhishma or his cousins once he got to Kurukshetra. Krishna had to teach him the Bhagavad Gita to remind him of his duties — to show him the cosmic form where all souls, good and bad, are part of the same Being, and to convince him to set aside his emotions when doing what was right. Only after this sermon was Arjuna ready to fight, and he eventually won the war.
+
+The Ramayana, too, is full of moments where *doing the right thing* and *standing up* are tested. The episode in Kishkindha Kanda captures the essence of Rama most clearly. [Vali](https://en.wikipedia.org/wiki/Vali_(Ramayana)) and Sugriva fight, and Rama strikes Vali from behind a tree. Vali, dying, asks Rama why he chose friendship with Sugriva instead of him. Vali was so powerful, he argues, that he would have searched all the worlds for Sita himself. Rama answers that Vali had ceased to be a rightful king the moment he usurped the throne from Sugriva. He also tells Vali that, as Jara in a future life, he will be the one to kill Krishna, Rama's next avatar.
+
+Rama knew the cost of war — he nearly lost Lakshmana in battle — yet still chose that path. The Ramayana does not dwell on his personal feelings, only on the decision he made and why. There would be no Ramayana had Rama chosen Vali over Sugriva.
+
+Doing your job does not always mean doing what you like. This guide is to help you look past personal preferences when judging right from wrong. There will be sacrifices and pain along the way. You should have the strength to face them. Reach out to your support system and explain your reasons. Try to get an honest opinion from someone you trust before you act.
